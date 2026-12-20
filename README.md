@@ -35,15 +35,22 @@ zeron plugin export antigravity-acp --to "<输出目录>/antigravity-acp-0.2.2.z
 
 ### 从发行版安装
 
-在 Zeron 的“设置 → 插件 → 安装…”中粘贴 GitHub Release 链接，或在聊天中调用 `install_plugin`：
+在 Zeron 的“设置 → 插件 → 安装…”中粘贴对应的 GitHub Release 链接，或在聊天中调用 `install_plugin`：
 
 ```json
 {
-  "url": "https://github.com/liao666brant/zeron-plugins/releases/latest"
+  "url": "https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.1.0"
 }
 ```
 
-固定版本时使用 `https://github.com/liao666brant/zeron-plugins/releases/tag/<tag>`。也可以直接提供 Release 中对应的 `.zeron-plugin` 资产链接。Zeron 会校验包内签名后安装，并在需要时请求插件权限。
+当前发行版链接如下。
+
+| 插件 | Release |
+| --- | --- |
+| `agent-quota` | <https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.1.0> |
+| `antigravity-acp` | <https://github.com/liao666brant/zeron-plugins/releases/tag/antigravity-acp-v0.2.2> |
+
+也可以直接提供 Release 中对应的 `.zeron-plugin` 资产链接。Zeron 会校验包内签名后安装，并在需要时请求插件权限。
 
 Antigravity 插件的 ACP 入口在 `antigravity-acp/bin/`。在 Zeron 的“添加自己的 Agent”中，Windows 使用 `antigravity-acp/bin/antigravity-acp.cmd`，Linux 或 macOS 使用 `antigravity-acp/bin/antigravity-acp`。客户端不能直接执行脚本时，使用 `node` 加 `antigravity-acp/bin/antigravity-acp.mjs`。入口继承标准输入、标准输出和退出码，ACP 数据由官方 `agy acp` 处理。
 
