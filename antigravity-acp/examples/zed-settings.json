@@ -1,0 +1,11 @@
+{
+  "agent_servers": {
+    "Antigravity (Zeron adapter)": {
+      "type": "custom",
+      "command": "node",
+      "args": [
+        "C:/path/to/zeron-plugins/antigravity-acp/bin/antigravity-acp.mjs"
+      ]
+    }
+  }
+}

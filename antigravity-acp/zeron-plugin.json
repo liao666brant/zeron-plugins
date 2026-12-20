@@ -1,0 +1,25 @@
+{
+  "description": "提供 Google Antigravity ACP 的透明启动和协议校验。",
+  "entry": "init.luau",
+  "icon": "icon.svg",
+  "id": "antigravity-acp",
+  "name": "Google Antigravity ACP",
+  "permissions": [],
+  "signature": {
+    "files": {
+      "README.md": "1db1def44e9edc24f80a225bed48b1e476d468c255f32ad6e03f1e5c796b6c8f",
+      "bin/antigravity-acp": "0efa6cf0b3484a06561f9ed589ed8ef6dc23e52ebffb86f0770d0404bc72bea0",
+      "bin/antigravity-acp.cmd": "62e3a7092754d4eb65d2cca1b4f4fb2d7ae528bebf8ab5e3b40ad31337b55db9",
+      "bin/antigravity-acp.mjs": "9d6e56c5a9213ceba16ec210de1a952cd43e35cea2ca89a89d4426ecc1ed4384",
+      "bin/check-acp.mjs": "a151a654b9b8980e853aa1abaabe37521f7f6985b246b5634eb959e3fe99f460",
+      "examples/jetbrains-acp.json": "2cfbcd3606a064c24342055b87ac6f40de4a4681ebbc8f6a89c1fe9c1ae7701c",
+      "examples/zed-settings.json": "034ac9115afeaa1f5bed03ec2e346f16ab7d2642fa3e1a89292e53bd455d5ff7",
+      "icon.svg": "e6f27aec774a7f7ef76ff9e94b2f4a03179cb431e17ad116ee09dabbdd61254d",
+      "init.luau": "4e65ce8d4bddb5f70f53494fbb0d3bd7c35c801d8f1eb65e980111432075deb0",
+      "zeron.luau": "a5f50d8840907893142590b024a095b0f39d1d28aaa06589708f73f8ac01c98d"
+    },
+    "key": "7jRg6oS52l6zBo_itOMmp6qK2GAPyHENYpFk1bDNwWw",
+    "sig": "lHgZaMr4se_xfSBGcqGa804iFzUDstftthLpKMlHcnwgu6otktoUbkLBezrxhM55X7Svm155sP68LZh9uXldBg"
+  },
+  "version": "0.2.2"
+}

@@ -1,0 +1,28 @@
+{
+  "commands": [
+    "agy"
+  ],
+  "description": "在标题栏直接显示各个 Agent 的 5 小时和每周剩余额度，并提供完整额度窗口。",
+  "entry": "init.luau",
+  "icon": "icon.svg",
+  "id": "agent-quota",
+  "name": "Agent 额度",
+  "permissions": [
+    "ui.add",
+    "usage.read",
+    "commands"
+  ],
+  "signature": {
+    "files": {
+      "README.md": "de84c611ab2cdd45092d63638a4f3d7069174f03d74a42818557564cc06b6180",
+      "icon.svg": "da2e9d44c640e3ff6147c10b87396ef2d273d6bc57bfb535a5fa499942f33b66",
+      "init.luau": "8c74ea8cc27ab0dc8162fbb2f519580ca0ca2159c4c66a7cc803a9c1865e9050",
+      "locales/en.json": "7d75f78e2b0ba1a67c70f563fa052e9f6640de487608f36de3f19a95c938ef48",
+      "quota_data.luau": "360ea385d49530853019213edd56f9898c66784d9ba644e73e54bd61a52efba1",
+      "zeron.luau": "a5f50d8840907893142590b024a095b0f39d1d28aaa06589708f73f8ac01c98d"
+    },
+    "key": "7jRg6oS52l6zBo_itOMmp6qK2GAPyHENYpFk1bDNwWw",
+    "sig": "9fY7hkQs1zZt3-TwQf0xrlic9VGw0N0lfWAIdemsiJlbrxUlWpR-YJjWYRFQh-YVWASUXfvvCY2UNTS6AWkrCA"
+  },
+  "version": "0.1.0"
+}
