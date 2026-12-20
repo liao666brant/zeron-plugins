@@ -2,6 +2,8 @@
 
 这个插件在 Zeron 标题栏直接显示每个已接入 Agent 的图标、5 小时剩余额度和每周剩余额度。点击标题栏额度区域后，弹窗会显示每个账户的完整额度窗口、剩余额度和预计重置时间。
 
+在“设置 → 插件 → Agent 额度”中可以分别开启或关闭 Codex、Antigravity、Claude Code、Gemini CLI、Cursor、Devin、Grok、Hermes、OpenCode、Pi、Muse、FX、OMP、ACP Agent、Zeron 和其他 Agent 的显示。开关同时作用于标题栏和额度弹窗，默认全部开启。
+
 插件使用 `zeron.usage_refresh` 和 `zeron.usage` 读取 Zeron 宿主账户，并通过官方 `agy usage --output-format text` 读取 Antigravity ACP 的额度。插件不访问 Google 私有接口，也不读取凭据。命令由 Antigravity CLI 自己完成认证和额度刷新。
 
 ## 权限

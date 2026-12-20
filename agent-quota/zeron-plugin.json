@@ -12,17 +12,148 @@
     "usage.read",
     "commands"
   ],
+  "settings": [
+    {
+      "default": true,
+      "description": "显示 Codex 的标题栏额度和额度面板。",
+      "id": "show_codex",
+      "kind": "switch",
+      "label": "显示 Codex",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Antigravity 的标题栏额度和额度面板。",
+      "id": "show_antigravity",
+      "kind": "switch",
+      "label": "显示 Antigravity",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Claude Code 的标题栏额度和额度面板。",
+      "id": "show_claude_code",
+      "kind": "switch",
+      "label": "显示 Claude Code",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Cursor 的标题栏额度和额度面板。",
+      "id": "show_cursor",
+      "kind": "switch",
+      "label": "显示 Cursor",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Devin 的标题栏额度和额度面板。",
+      "id": "show_devin",
+      "kind": "switch",
+      "label": "显示 Devin",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Grok 的标题栏额度和额度面板。",
+      "id": "show_grok",
+      "kind": "switch",
+      "label": "显示 Grok",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Hermes 的标题栏额度和额度面板。",
+      "id": "show_hermes",
+      "kind": "switch",
+      "label": "显示 Hermes",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Gemini CLI 的标题栏额度和额度面板。",
+      "id": "show_gemini_cli",
+      "kind": "switch",
+      "label": "显示 Gemini CLI",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 OpenCode 的标题栏额度和额度面板。",
+      "id": "show_opencode",
+      "kind": "switch",
+      "label": "显示 OpenCode",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Pi 的标题栏额度和额度面板。",
+      "id": "show_pi",
+      "kind": "switch",
+      "label": "显示 Pi",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Muse 的标题栏额度和额度面板。",
+      "id": "show_muse",
+      "kind": "switch",
+      "label": "显示 Muse",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 FX 的标题栏额度和额度面板。",
+      "id": "show_fx",
+      "kind": "switch",
+      "label": "显示 FX",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 OMP 的标题栏额度和额度面板。",
+      "id": "show_omp",
+      "kind": "switch",
+      "label": "显示 OMP",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示已注册 ACP Agent 的标题栏额度和额度面板。",
+      "id": "show_registry",
+      "kind": "switch",
+      "label": "显示 ACP Agent",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示 Zeron 的标题栏额度和额度面板。",
+      "id": "show_zeron",
+      "kind": "switch",
+      "label": "显示 Zeron",
+      "section": "Agent 显示"
+    },
+    {
+      "default": true,
+      "description": "显示未列出的 Agent 的标题栏额度和额度面板。",
+      "id": "show_other",
+      "kind": "switch",
+      "label": "显示其他 Agent",
+      "section": "Agent 显示"
+    }
+  ],
+  "settings_description": "选择在标题栏和额度面板中显示的 Agent。",
   "signature": {
     "files": {
-      "README.md": "de84c611ab2cdd45092d63638a4f3d7069174f03d74a42818557564cc06b6180",
+      "README.md": "c362357e5c430f512fca043cbff7d4cc63a84ff1344fad349bf8c1ca7dc87cfb",
       "icon.svg": "da2e9d44c640e3ff6147c10b87396ef2d273d6bc57bfb535a5fa499942f33b66",
-      "init.luau": "8c74ea8cc27ab0dc8162fbb2f519580ca0ca2159c4c66a7cc803a9c1865e9050",
+      "init.luau": "dca2b8392d288a5bfa5daa8b9ac7ad4cb95e76d85e5461db9adb1e2243869369",
       "locales/en.json": "7d75f78e2b0ba1a67c70f563fa052e9f6640de487608f36de3f19a95c938ef48",
       "quota_data.luau": "360ea385d49530853019213edd56f9898c66784d9ba644e73e54bd61a52efba1",
       "zeron.luau": "a5f50d8840907893142590b024a095b0f39d1d28aaa06589708f73f8ac01c98d"
     },
     "key": "7jRg6oS52l6zBo_itOMmp6qK2GAPyHENYpFk1bDNwWw",
-    "sig": "9fY7hkQs1zZt3-TwQf0xrlic9VGw0N0lfWAIdemsiJlbrxUlWpR-YJjWYRFQh-YVWASUXfvvCY2UNTS6AWkrCA"
+    "sig": "Vfa8WjIeaKH708EbozmwohDBrf84IiP-NliDLYaSaoUGuc6up5CkmbQxGI6VEtzui2cwJWp6WdIIFviLgITBCA"
   },
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

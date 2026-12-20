@@ -27,7 +27,7 @@ zeron plugin verify "<Zeron 数据目录>/plugins/<id>"
 已安装并验证的插件可以导出为安装包：
 
 ```text
-zeron plugin export agent-quota --to "<输出目录>/agent-quota-0.1.0.zeron-plugin"
+zeron plugin export agent-quota --to "<输出目录>/agent-quota-<version>.zeron-plugin"
 zeron plugin export antigravity-acp --to "<输出目录>/antigravity-acp-0.2.2.zeron-plugin"
 ```
 
@@ -35,24 +35,34 @@ zeron plugin export antigravity-acp --to "<输出目录>/antigravity-acp-0.2.2.z
 
 ### 从发行版安装
 
-在 Zeron 的“设置 → 插件 → 安装…”中粘贴对应的 GitHub Release 链接，或在聊天中调用 `install_plugin`：
+在 Zeron 的“设置 → 插件 → 安装…”中粘贴已发布的 GitHub Release 链接，或在聊天中调用 `install_plugin`：
 
 ```json
 {
-  "url": "https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.1.0"
+  "url": "https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.2.0"
 }
 ```
 
-当前发行版链接如下。
+已发布发行版链接如下。`agent-quota` 当前版本为 `0.2.0`。
 
 | 插件 | Release |
 | --- | --- |
-| `agent-quota` | <https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.1.0> |
+| `agent-quota` | <https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.2.0> |
 | `antigravity-acp` | <https://github.com/liao666brant/zeron-plugins/releases/tag/antigravity-acp-v0.2.2> |
 
 也可以直接提供 Release 中对应的 `.zeron-plugin` 资产链接。Zeron 会校验包内签名后安装，并在需要时请求插件权限。
 
-Antigravity 插件的 ACP 入口在 `antigravity-acp/bin/`。在 Zeron 的“添加自己的 Agent”中，Windows 使用 `antigravity-acp/bin/antigravity-acp.cmd`，Linux 或 macOS 使用 `antigravity-acp/bin/antigravity-acp`。客户端不能直接执行脚本时，使用 `node` 加 `antigravity-acp/bin/antigravity-acp.mjs`。入口继承标准输入、标准输出和退出码，ACP 数据由官方 `agy acp` 处理。
+### 在 Zeron 中添加 Antigravity ACP
+
+安装插件后，打开“设置 → Providers → 添加 Agent → 添加自己的 Agent”，填写以下内容：
+
+- 名称填写 `Google Antigravity ACP`
+- 命令填写 `agy acp --process-per-session`
+- 环境变量留空
+
+如果 `agy` 不在 PATH 中，命令填写安装后插件目录中的绝对路径。Windows 使用 `antigravity-acp/bin/antigravity-acp.cmd`，Linux 或 macOS 使用 `antigravity-acp/bin/antigravity-acp`。插件安装不会自动写入 ACP Registry，保存此表单后才会完成注册。
+
+在其他 ACP 客户端中，Windows 使用 `antigravity-acp/bin/antigravity-acp.cmd`，Linux 或 macOS 使用 `antigravity-acp/bin/antigravity-acp`。客户端不能直接执行脚本时，使用 `node` 加 `antigravity-acp/bin/antigravity-acp.mjs`。入口继承标准输入、标准输出和退出码，ACP 数据由官方 `agy acp` 处理。
 
 ## 本地检查
 
