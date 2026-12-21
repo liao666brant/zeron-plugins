@@ -39,15 +39,15 @@ zeron plugin export antigravity-acp --to "<输出目录>/antigravity-acp-0.2.2.z
 
 ```json
 {
-  "url": "https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.2.0"
+  "url": "https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.2.1"
 }
 ```
 
-已发布发行版链接如下。`agent-quota` 当前版本为 `0.2.0`。
+已发布发行版链接如下。`agent-quota` 当前版本为 `0.2.1`。
 
 | 插件 | Release |
 | --- | --- |
-| `agent-quota` | <https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.2.0> |
+| `agent-quota` | <https://github.com/liao666brant/zeron-plugins/releases/tag/agent-quota-v0.2.1> |
 | `antigravity-acp` | <https://github.com/liao666brant/zeron-plugins/releases/tag/antigravity-acp-v0.2.2> |
 
 也可以直接提供 Release 中对应的 `.zeron-plugin` 资产链接。Zeron 会校验包内签名后安装，并在需要时请求插件权限。

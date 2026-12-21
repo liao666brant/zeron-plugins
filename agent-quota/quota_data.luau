@@ -48,16 +48,56 @@ local function parse_agy_usage(output: string): any
 end
 
 local function read_host_usage(on_ok: (any) -> (), on_failed: (any) -> ())
-	local function read_cached()
-		zeron.usage():after(on_ok, on_failed)
-	end
-	zeron.usage_refresh():after(read_cached, function(err: any)
-		if zeron.reason(err) == "paced" then
-			read_cached()
-		else
-			on_failed(err)
+	local settled = false
+	local function succeed(value: any)
+		if settled then
+			return
 		end
-	end)
+		settled = true
+		on_ok(value)
+	end
+	local function fail(err: any)
+		if settled then
+			return
+		end
+		settled = true
+		on_failed(err)
+	end
+	local function read_after_refresh(previous_error: any?)
+		local refreshed = false
+		local function finish_refresh()
+			if refreshed then
+				return
+			end
+			refreshed = true
+			zeron.usage():after(succeed, function(err: any)
+				fail(err or previous_error)
+			end)
+		end
+		zeron.usage_refresh():after(finish_refresh, finish_refresh)
+		ui.after(5000, function()
+			if settled then
+				return
+			end
+			zeron.usage():after(function(value: any)
+				if type(value) == "table" and #value > 0 then
+					succeed(value)
+				else
+					fail("额度刷新超时")
+				end
+			end, function(err: any)
+				fail(err or previous_error or "额度读取失败")
+			end)
+		end)
+	end
+	zeron.usage():after(function(value: any)
+		if type(value) == "table" and #value > 0 then
+			succeed(value)
+			zeron.usage_refresh():after(function() end, function() end)
+		else
+			read_after_refresh(nil)
+		end
+	end, read_after_refresh)
 end
 
 local function read_agy_usage(on_ok: (any) -> (), on_failed: (any) -> ())
