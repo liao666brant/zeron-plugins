@@ -149,11 +149,11 @@
       "icon.svg": "da2e9d44c640e3ff6147c10b87396ef2d273d6bc57bfb535a5fa499942f33b66",
       "init.luau": "dca2b8392d288a5bfa5daa8b9ac7ad4cb95e76d85e5461db9adb1e2243869369",
       "locales/en.json": "7d75f78e2b0ba1a67c70f563fa052e9f6640de487608f36de3f19a95c938ef48",
-      "quota_data.luau": "360ea385d49530853019213edd56f9898c66784d9ba644e73e54bd61a52efba1",
+      "quota_data.luau": "3663a7983341d358855a5b56900089b351220caf88f5990abadfddaea6c1f714",
       "zeron.luau": "a5f50d8840907893142590b024a095b0f39d1d28aaa06589708f73f8ac01c98d"
     },
     "key": "7jRg6oS52l6zBo_itOMmp6qK2GAPyHENYpFk1bDNwWw",
-    "sig": "Vfa8WjIeaKH708EbozmwohDBrf84IiP-NliDLYaSaoUGuc6up5CkmbQxGI6VEtzui2cwJWp6WdIIFviLgITBCA"
+    "sig": "zDL7oTG4SA_lMnjsfp9xVe0B3xx5wrNbviExKRs8YpOqMOkvbO6UKLx3XE674JtmxmpPGW4kDNQEhFFOfeARCg"
   },
   "version": "0.2.1"
 }
